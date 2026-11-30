@@ -185,5 +185,13 @@ M.defaults()                                                    *M.defaults()*
 
 
 
+M.trigger_mode()                                            *M.trigger_mode()*
+    switches the hl-namespace depending on the mode. Reads the mode from the
+    ModeChanged event when given, otherwise from `nvim_get_mode()` (used by the
+    SafeState self-heal). Sets the window-local namespace only when it actually
+    changes.
+
+
+
 
  vim:tw=78:ts=8:ft=help:norl:
