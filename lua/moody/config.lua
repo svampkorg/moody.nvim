@@ -196,7 +196,7 @@ local function setup_ns_and_hlgroups()
     })
 
     hl(M["ns_" .. mode], "CursorLine", { bg = mode_color_blended })
-    hl(M["ns_" .. mode], "ColorColumn", { bg = mode_color_blended_darker })
+    -- hl(M["ns_" .. mode], "ColorColumn", { bg = mode_color_blended_darker })
 
     hl(M["ns_" .. mode], "CursorLineInverse", { fg = mode_color_blended })
 
