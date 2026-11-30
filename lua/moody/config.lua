@@ -136,7 +136,7 @@ local function setup_ns_and_hlgroups()
 
     local mode_color_unblended = M.options.hl_unblended[mode]
     local mode_color_blended = M.options.hl_blended[mode]
-    local mode_color_blended_darker = blend(tohex(normalHl.bg), 0.5, M.options.hl_blended[mode])
+    -- local mode_color_blended_darker = blend(tohex(normalHl.bg), 0.5, M.options.hl_blended[mode])
 
     hl(M["ns_" .. mode], "LineNr", {
       fg = column_hl.fg or lineNrHl.fg,
